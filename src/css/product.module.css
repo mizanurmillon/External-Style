@@ -1,0 +1,36 @@
+.header{
+    background-color: rgb(0, 0, 0);
+    color: aliceblue;
+    padding: 10px;
+    text-align: center;
+}
+
+.container{
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.img{
+    width: 300px;
+}
+
+.card{
+    border: 1px solid #ddd;
+    box-shadow: 1px 1px 3px 1px #ddd;
+    width: 300px;
+    margin: 10px;
+}
+
+.textWrap{
+    padding: 10px;
+}
+
+.textWrap h4{
+    margin: 0;
+    margin-bottom: 10px;
+}
+
+.textWrap p{
+    margin: 0;
+}
+
